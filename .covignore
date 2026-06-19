@@ -1,0 +1,9 @@
+# Paths excluded from the coverage gate (regex over coverage-profile lines).
+# Keep this list small and well-justified.
+
+# Entry point — flag/env wiring, syscall.Exec handoff, signal/exit plumbing.
+# No behaviour worth a unit test; exercised by the e2e smoke instead.
+github.com/kfet/gorun/cmd/gorun/main.go
+
+# End-to-end smoke package; exercised by `make e2e`, not unit tests.
+^github.com/kfet/gorun/e2e/
