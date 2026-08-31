@@ -3,6 +3,13 @@
 All notable changes to gorun are documented here. The format loosely
 follows Keep a Changelog; versions are semver.
 
+## 0.1.1
+
+- Release: the Homebrew tap is now pushed with an ssh deploy key scoped to
+  this repository (`HOMEBREW_TAP_SSH_KEY`) instead of the shared
+  account-wide `HOMEBREW_TAP_TOKEN` PAT. github.com's host key is pinned,
+  and the tap push retries with a rebase when two releases race.
+
 ## 0.1.0
 
 Initial release.
